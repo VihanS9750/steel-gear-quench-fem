@@ -1,0 +1,35 @@
+h =500
+===== PHASE VOLUME RESULTS =====  
+Total Volume: 8094.551918
+Austenite: 401.788642
+Bainite: 513.269662
+Ferrite: 556.170644
+Pearlite: 83.905597
+Martensite: 6539.417375
+
+h=1500 
+===== PHASE VOLUME RESULTS =====
+Total Volume: 8094.551918
+Austenite: 132.346999
+Bainite: 185.021391
+Ferrite: 122.764103
+Pearlite: 24.745502
+Martensite: 7629.673921
+
+h=3000
+===== PHASE VOLUME RESULTS =====
+Total Volume: 8094.551918
+Austenite: 77.605831
+Bainite: 95.709717
+Ferrite: 53.021470
+Pearlite: 11.706632
+Martensite: 7856.508267
+
+h=50
+===== PHASE VOLUME RESULTS =====
+Total Volume: 8094.551918
+Austenite: 732.926774
+Bainite: 759.425722
+Ferrite: 5892.150392
+Pearlite: 710.049031
+Martensite: 0.000000

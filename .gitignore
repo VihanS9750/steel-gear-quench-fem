@@ -1,0 +1,41 @@
+# Runnable Abaqus model files — kept PRIVATE (not published)
+*.inp
+*.cae
+
+# Abaqus solver output & scratch files
+*.odb
+*.dat
+*.msg
+*.sta
+*.com
+*.prt
+*.sim
+*.lck
+*.rpy
+*.rpy.*
+*.rec
+*.log
+*.ipm
+*.mdl
+*.stt
+*.res
+*.sel
+*.fil
+*.023
+*.abq
+*.pac
+explicit*
+
+# CAE auto-backups
+*.cae.bak
+*.jnl.bak
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
